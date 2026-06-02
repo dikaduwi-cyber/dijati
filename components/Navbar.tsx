@@ -59,7 +59,7 @@ export default function Navbar() {
               Admin Dashboard
             </Link>
             <a
-              href="https://wa.me/6281234567890"
+              href="https://wa.me/6282137447852"
               target="_blank"
               rel="noopener noreferrer"
               className="px-4 py-2 text-sm font-medium text-white bg-[#25D366] rounded-[10px] hover:bg-[#20b858] transition-all duration-300 flex items-center gap-2 shadow-md shadow-[#25D366]/10"
@@ -102,7 +102,7 @@ export default function Navbar() {
             Admin Dashboard
           </Link>
           <a
-            href="https://wa.me/6281234567890"
+            href="https://wa.me/6282137447852"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full mt-2 py-3 text-center font-medium text-white bg-[#25D366] rounded-[10px] flex items-center justify-center gap-2"
