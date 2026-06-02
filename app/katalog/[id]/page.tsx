@@ -53,7 +53,7 @@ export default function ProductDetailPage() {
           </div>
 
           <div className="flex flex-col sm:flex-row gap-4">
-            <a href="https://wa.me/6281234567890" className="flex-1 py-4 bg-[#25D366] text-white rounded-[10px] font-medium flex items-center justify-center gap-2 hover:bg-[#20b858]">
+            <a href="https://wa.me/6282137447852" className="flex-1 py-4 bg-[#25D366] text-white rounded-[10px] font-medium flex items-center justify-center gap-2 hover:bg-[#20b858]">
               <Phone size={20} /> Chat WhatsApp
             </a>
           </div>

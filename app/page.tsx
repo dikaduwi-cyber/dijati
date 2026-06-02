@@ -58,7 +58,7 @@ export default function Home() {
                 Lihat Katalog
               </Link>
               <a 
-                href="https://wa.me/6281234567890"
+                href="https://wa.me/6282137447852"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="px-6 py-3 bg-[#25D366] text-white rounded-[10px] font-medium flex items-center justify-center gap-2 hover:bg-[#20b858] transition-all shadow-lg shadow-[#25D366]/20"
