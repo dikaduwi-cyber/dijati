@@ -4,7 +4,10 @@ export interface ProductType {
   id: number;
   name: string;
   price: string;
-  material: string;
+  material?: string;
+  description?: string;
+  dimensions?: string;
+  slug?: string;
   img: string;
 }
 
