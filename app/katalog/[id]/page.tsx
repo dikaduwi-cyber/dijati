@@ -90,11 +90,11 @@ Mohon informasi lebih lanjut.`
         {/* Gallery */}
         <div className="w-full lg:w-1/2">
 
-          <div className="bg-[#FAF8F5] rounded-xl overflow-hidden border border-[#EAEAEA] h-[500px]">
+          <div className="bg-[#FAF8F5] rounded-xl overflow-hidden border border-[#EAEAEA] aspect-[4/3] flex items-center justify-center p-2">
             <img
               src={mainImage}
               alt={product.name}
-              className="w-full h-full object-cover"
+              className="w-full h-full object-contain"
             />
           </div>
 
@@ -107,7 +107,7 @@ Mohon informasi lebih lanjut.`
                   src={img}
                   alt={`thumb-${index}`}
                   onClick={() => setMainImage(img)}
-                  className={`w-24 h-24 object-cover rounded-lg border cursor-pointer ${
+                  className={`w-24 h-24 object-contain bg-white rounded-lg border cursor-pointer ${
                     mainImage === img
                       ? "border-[#C9A063] border-2"
                       : "border-gray-200"
